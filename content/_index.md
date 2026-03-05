@@ -176,7 +176,7 @@ sections:
       items:
         - title: Базовые техники профилирования
           text: |
-            ==30 марта - 1 апреля== 2026, ведущий: **Алексей Рагозин**<br/>
+            Ведущий: **Алексей Рагозин**<br/>
             <br/>
             **<ins>[Скачать](uploads/profiling.pdf)</ins>** описание модуля.<br/>
             Основные разделы:
@@ -187,12 +187,12 @@ sections:
             - "Кейсы и советы по применению"
           image: screenshots/flamegraph.png
           button:
-            text: Записаться на апрель
+            text: Записаться
             url: https://aragozin.timepad.ru/event/3780615/
 
         - title: "Память JVM: анализ дампов кучи и утечек памяти"
           text: |
-            ==16-17 апреля== 2026, ведущий: **Владимир Плизга**<br/>
+            Ведущий: **Владимир Плизга**<br/>
             <br/>
             **<ins>[Скачать](uploads/heap-dumps.pdf)</ins>** описание модуля.<br/>
             Основные разделы:
@@ -203,12 +203,12 @@ sections:
             - "Способы обнаружения и устранения утечек"
           image: screenshots/mat.png
           button:
-            text: Записаться на апрель
+            text: Записаться
             url: https://aragozin.timepad.ru/event/3780696/
 
         - title: Мониторинг JVM
           text: |
-            ==15 мая== 2026, ведущий: **Владимир Плизга**<br/>
+            Ведущий: **Владимир Плизга**<br/>
             <br/>
             **<ins>[Скачать](uploads/metrics.pdf)</ins>** описание модуля.<br/>
             Основные разделы:
@@ -219,12 +219,12 @@ sections:
             - "Лучшие практики по работе с метриками"
           image: screenshots/grafana-jvm-narrow.png
           button:
-            text: Записаться на май
+            text: Записаться
             url: https://aragozin.timepad.ru/event/3780697/
 
         - title: "Java Flight Recorder и Mission&nbsp;Control: глубокое погружение"
           text: |
-            ==28-29 мая== 2026, ведущий: **Алексей Рагозин**<br/>
+            Ведущий: **Алексей Рагозин**<br/>
             <br/>
             **<ins>[Скачать](uploads/jfr.pdf)</ins>** описание модуля.<br/>
             Основные разделы:
@@ -235,7 +235,7 @@ sections:
             - "Новейшие и кастомные события"
           image: screenshots/jmc.jpg
           button:
-            text: Записаться на май
+            text: Записаться
             url: https://aragozin.timepad.ru/event/3780698/
 
         - title: "JVM, Linux, контейнеры"
@@ -251,7 +251,7 @@ sections:
             - "Лимиты на ресурсы контейнеров с JVM"
           image: duke/duke-n-pin.png
           button:
-            text: Записаться в лист ожидания
+            text: Записаться
             url: https://aragozin.timepad.ru/event/3780700/
 
         - title: "Многопоточность JVM: проблемы и их диагностика"
@@ -267,7 +267,7 @@ sections:
             - "Утечки в многопоточных моделях"
           image: screenshots/visual-vm-threads.jpg
           button:
-            text: Записаться в лист ожидания
+            text: Записаться
             url: https://aragozin.timepad.ru/event/3780701/
 
 
