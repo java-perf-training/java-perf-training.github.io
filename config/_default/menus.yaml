@@ -21,7 +21,10 @@ main:
   - name: Отзывы
     weight: 60
     url: /#feedback
-  #   hasChildren: true
-  # - parent: Resources
-  #   name: Blog
-  #   url: blog/
+  - name: Архив
+    weight: 70
+    # hasChildren: true
+    url: /#archive
+  # - parent: Архив
+    # name: Вебинар 1
+    # url: archive/webinar_1

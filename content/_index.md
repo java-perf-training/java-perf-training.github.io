@@ -336,10 +336,17 @@ sections:
         css_style: ""
 
   - block: markdown
+    id: archive
+    content:
+      title: "Материалы прошедших занятий"
+      text: |
+        Посмотреть видеозаписи, слайды, демо-проекты и другие материалы наших прошлых занятий можно на [странице Архив](archive/).
+    design:
+      columns: "1"
+
+  - block: markdown
     id: duke-stand
     content:
-      # title: "Эти риски можно снизить📉"
-      # subtitle: "Даем разработчикам необходимые знания и навыки"
       text: |
         ![Привет!](duke/stand-360.png)
     design:
